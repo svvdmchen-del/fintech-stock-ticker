@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-04T15:40:04.943Z",
+  "updated_at": "2026-12-04T22:44:09.277Z",
   "assets": [
     {
       "symbol": "CRUDE OIL",
       "display_name": "CRUDE OIL",
       "ticker": "CL=F",
       "source": "NYMEX WTI",
-      "price": 81.85,
+      "price": 83.07,
       "currency": "USD",
-      "formatted_price": "$81.85",
-      "change_pct": -2.98,
+      "formatted_price": "$83.07",
+      "change_pct": -1.53,
       "change_cls": "down",
-      "change_text": "▼ 2.98%"
+      "change_text": "▼ 1.53%"
     },
     {
       "symbol": "GOLD COMEX",
       "display_name": "GOLD COMEX",
       "ticker": "GC=F",
       "source": "COMEX Gold",
-      "price": 3741.3,
+      "price": 3820.1,
       "currency": "USD",
-      "formatted_price": "$3,741.30",
-      "change_pct": -0.78,
-      "change_cls": "down",
-      "change_text": "▼ 0.78%"
+      "formatted_price": "$3,820.10",
+      "change_pct": 1.3,
+      "change_cls": "up",
+      "change_text": "▲ 1.30%"
     },
     {
       "symbol": "GOLD (IND 22K)",
@@ -33,9 +33,9 @@
       "price": 11518,
       "currency": "INR",
       "formatted_price": "₹11,518.00",
-      "change_pct": -0.78,
+      "change_pct": 1.3,
       "change_cls": "up",
-      "change_text": "▲ 0.78%"
+      "change_text": "▲ 1.30%"
     },
     {
       "symbol": "USD/INR",
