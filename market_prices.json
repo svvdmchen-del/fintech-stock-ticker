@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:44:09.277Z",
+  "updated_at": "2026-12-05T03:51:22.381Z",
   "assets": [
     {
       "symbol": "CRUDE OIL",
@@ -42,12 +42,12 @@
       "display_name": "USD/INR",
       "ticker": "INR=X",
       "source": "Forex Interbank",
-      "price": 92.96,
+      "price": 92.98,
       "currency": "INR",
-      "formatted_price": "₹92.96",
-      "change_pct": 0.09,
+      "formatted_price": "₹92.98",
+      "change_pct": 0.11,
       "change_cls": "up",
-      "change_text": "▲ 0.09%"
+      "change_text": "▲ 0.11%"
     },
     {
       "symbol": "SENSEX",
