@@ -1,197 +1,197 @@
 {
-  "updated_at": "2026-12-07T00:41:26.769Z",
+  "updated_at": "2026-12-07T08:59:41.525Z",
   "assets": [
     {
       "symbol": "CRUDE OIL",
       "display_name": "CRUDE OIL",
       "ticker": "CL=F",
       "source": "NYMEX WTI",
-      "price": 83.01,
+      "price": 84.77,
       "currency": "USD",
-      "formatted_price": "$83.01",
-      "change_pct": -0.17,
-      "change_cls": "down",
-      "change_text": "▼ 0.17%"
+      "formatted_price": "$84.77",
+      "change_pct": 1.95,
+      "change_cls": "up",
+      "change_text": "▲ 1.95%"
     },
     {
       "symbol": "GOLD COMEX",
       "display_name": "GOLD COMEX",
       "ticker": "GC=F",
       "source": "COMEX Gold",
-      "price": 3844.7,
+      "price": 3822,
       "currency": "USD",
-      "formatted_price": "$3,844.70",
-      "change_pct": 1.62,
+      "formatted_price": "$3,822.00",
+      "change_pct": 1.02,
       "change_cls": "up",
-      "change_text": "▲ 1.62%"
+      "change_text": "▲ 1.02%"
     },
     {
       "symbol": "GOLD (IND 22K)",
       "display_name": "GOLD (IND 22K)",
       "ticker": "IBJA:916_1G",
       "source": "ibjarates.com (916 Purity)",
-      "price": 11518,
+      "price": 11778,
       "currency": "INR",
-      "formatted_price": "₹11,518.00",
-      "change_pct": 1.62,
+      "formatted_price": "₹11,778.00",
+      "change_pct": 1.02,
       "change_cls": "up",
-      "change_text": "▲ 1.62%"
+      "change_text": "▲ 1.02%"
     },
     {
       "symbol": "USD/INR",
       "display_name": "USD/INR",
       "ticker": "INR=X",
       "source": "Forex Interbank",
-      "price": 92.96,
+      "price": 92.8525,
       "currency": "INR",
-      "formatted_price": "₹92.96",
-      "change_pct": 0,
-      "change_cls": "flat",
-      "change_text": "● 0.00%"
+      "formatted_price": "₹92.85",
+      "change_pct": -0.12,
+      "change_cls": "down",
+      "change_text": "▼ 0.12%"
     },
     {
       "symbol": "SENSEX",
       "display_name": "SENSEX",
       "ticker": "^BSESN",
       "source": "BSE via Yahoo Finance",
-      "price": 83796.94,
+      "price": 83944.27,
       "currency": "INR",
-      "formatted_price": "₹83,796.94",
-      "change_pct": 0.52,
+      "formatted_price": "₹83,944.27",
+      "change_pct": 0.18,
       "change_cls": "up",
-      "change_text": "▲ 0.52%"
+      "change_text": "▲ 0.18%"
     },
     {
       "symbol": "NIFTY 500",
       "display_name": "NIFTY 500",
       "ticker": "INDEXNSE:NIFTY_500",
       "source": "NSE India",
-      "price": 24066.25,
+      "price": 24105.15,
       "currency": "INR",
-      "formatted_price": "₹24,066.25",
-      "change_pct": 0.07,
+      "formatted_price": "₹24,105.15",
+      "change_pct": 0.16,
       "change_cls": "up",
-      "change_text": "▲ 0.07%"
+      "change_text": "▲ 0.16%"
     },
     {
       "symbol": "NIFTY_AUTO",
       "display_name": "NIFTY_AUTO",
       "ticker": "INDEXNSE:NIFTY_AUTO",
       "source": "NSE India",
-      "price": 27954.1,
+      "price": 27932.95,
       "currency": "INR",
-      "formatted_price": "₹27,954.10",
-      "change_pct": -0.62,
+      "formatted_price": "₹27,932.95",
+      "change_pct": -0.08,
       "change_cls": "down",
-      "change_text": "▼ 0.62%"
+      "change_text": "▼ 0.08%"
     },
     {
       "symbol": "NIFTY_ENERGY",
       "display_name": "NIFTY_ENERGY",
       "ticker": "INDEXNSE:NIFTY_ENERGY",
       "source": "NSE India",
-      "price": 37027.95,
+      "price": 36985.05,
       "currency": "INR",
-      "formatted_price": "₹37,027.95",
-      "change_pct": -0.61,
+      "formatted_price": "₹36,985.05",
+      "change_pct": -0.12,
       "change_cls": "down",
-      "change_text": "▼ 0.61%"
+      "change_text": "▼ 0.12%"
     },
     {
       "symbol": "NIFTY_FIN_SERV",
       "display_name": "NIFTY_FIN_SERV",
       "ticker": "INDEXNSE:NIFTY_FIN_SERVICE",
       "source": "NSE India",
-      "price": 28733.4,
+      "price": 28592.1,
       "currency": "INR",
-      "formatted_price": "₹28,733.40",
-      "change_pct": 0.42,
-      "change_cls": "up",
-      "change_text": "▲ 0.42%"
+      "formatted_price": "₹28,592.10",
+      "change_pct": -0.49,
+      "change_cls": "down",
+      "change_text": "▼ 0.49%"
     },
     {
       "symbol": "NIFTY_FMCG",
       "display_name": "NIFTY_FMCG",
       "ticker": "INDEXNSE:NIFTY_FMCG",
       "source": "NSE India",
-      "price": 49210.1,
+      "price": 49353.9,
       "currency": "INR",
-      "formatted_price": "₹49,210.10",
-      "change_pct": 0.84,
+      "formatted_price": "₹49,353.90",
+      "change_pct": 0.29,
       "change_cls": "up",
-      "change_text": "▲ 0.84%"
+      "change_text": "▲ 0.29%"
     },
     {
       "symbol": "NIFTY_INFRA",
       "display_name": "NIFTY_INFRA",
       "ticker": "INDEXNSE:NIFTY_INFRA",
       "source": "NSE India",
-      "price": 9424.15,
+      "price": 9389.9,
       "currency": "INR",
-      "formatted_price": "₹9,424.15",
-      "change_pct": -0.44,
+      "formatted_price": "₹9,389.90",
+      "change_pct": -0.36,
       "change_cls": "down",
-      "change_text": "▼ 0.44%"
+      "change_text": "▼ 0.36%"
     },
     {
       "symbol": "NIFTY_IT",
       "display_name": "NIFTY_IT",
       "ticker": "INDEXNSE:NIFTY_IT",
       "source": "NSE India",
-      "price": 32923.9,
+      "price": 34337.95,
       "currency": "INR",
-      "formatted_price": "₹32,923.90",
-      "change_pct": 1.94,
+      "formatted_price": "₹34,337.95",
+      "change_pct": 4.29,
       "change_cls": "up",
-      "change_text": "▲ 1.94%"
+      "change_text": "▲ 4.29%"
     },
     {
       "symbol": "NIFTY_MEDIA",
       "display_name": "NIFTY_MEDIA",
       "ticker": "INDEXNSE:NIFTY_MEDIA",
       "source": "NSE India",
-      "price": 1692.7,
+      "price": 1689.95,
       "currency": "INR",
-      "formatted_price": "₹1,692.70",
-      "change_pct": 0.1,
-      "change_cls": "up",
-      "change_text": "▲ 0.10%"
+      "formatted_price": "₹1,689.95",
+      "change_pct": -0.16,
+      "change_cls": "down",
+      "change_text": "▼ 0.16%"
     },
     {
       "symbol": "NIFTY_METAL",
       "display_name": "NIFTY_METAL",
       "ticker": "INDEXNSE:NIFTY_METAL",
       "source": "NSE India",
-      "price": 11801.2,
+      "price": 11908.55,
       "currency": "INR",
-      "formatted_price": "₹11,801.20",
-      "change_pct": -0.19,
-      "change_cls": "down",
-      "change_text": "▼ 0.19%"
+      "formatted_price": "₹11,908.55",
+      "change_pct": 0.91,
+      "change_cls": "up",
+      "change_text": "▲ 0.91%"
     },
     {
       "symbol": "NIFTY_PHARMA",
       "display_name": "NIFTY_PHARMA",
       "ticker": "INDEXNSE:NIFTY_PHARMA",
       "source": "NSE India",
-      "price": 29840.55,
+      "price": 30269.45,
       "currency": "INR",
-      "formatted_price": "₹29,840.55",
-      "change_pct": -0.17,
-      "change_cls": "down",
-      "change_text": "▼ 0.17%"
+      "formatted_price": "₹30,269.45",
+      "change_pct": 1.44,
+      "change_cls": "up",
+      "change_text": "▲ 1.44%"
     },
     {
       "symbol": "NIFTY_REALTY",
       "display_name": "NIFTY_REALTY",
       "ticker": "INDEXNSE:NIFTY_REALTY",
       "source": "NSE India",
-      "price": 954.85,
+      "price": 932.35,
       "currency": "INR",
-      "formatted_price": "₹954.85",
-      "change_pct": 0.1,
-      "change_cls": "up",
-      "change_text": "▲ 0.10%"
+      "formatted_price": "₹932.35",
+      "change_pct": -2.36,
+      "change_cls": "down",
+      "change_text": "▼ 2.36%"
     }
   ]
 }
