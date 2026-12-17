@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-17T10:15:30.270Z",
+  "updated_at": "2026-12-17T16:38:25.656Z",
   "assets": [
     {
       "symbol": "CRUDE OIL",
       "display_name": "CRUDE OIL",
       "ticker": "CL=F",
       "source": "NYMEX WTI",
-      "price": 79.03,
+      "price": 80.79,
       "currency": "USD",
-      "formatted_price": "$79.03",
-      "change_pct": 1.4,
+      "formatted_price": "$80.79",
+      "change_pct": 3.66,
       "change_cls": "up",
-      "change_text": "▲ 1.40%"
+      "change_text": "▲ 3.66%"
     },
     {
       "symbol": "GOLD COMEX",
       "display_name": "GOLD COMEX",
       "ticker": "GC=F",
       "source": "COMEX Gold",
-      "price": 3700.4,
+      "price": 3692.5,
       "currency": "USD",
-      "formatted_price": "$3,700.40",
-      "change_pct": 1.69,
+      "formatted_price": "$3,692.50",
+      "change_pct": 1.48,
       "change_cls": "up",
-      "change_text": "▲ 1.69%"
+      "change_text": "▲ 1.48%"
     },
     {
       "symbol": "GOLD (IND 22K)",
       "display_name": "GOLD (IND 22K)",
       "ticker": "IBJA:916_1G",
       "source": "ibjarates.com (916 Purity)",
-      "price": 11495,
+      "price": 11500,
       "currency": "INR",
-      "formatted_price": "₹11,495.00",
-      "change_pct": 1.69,
+      "formatted_price": "₹11,500.00",
+      "change_pct": 1.48,
       "change_cls": "up",
-      "change_text": "▲ 1.69%"
+      "change_text": "▲ 1.48%"
     },
     {
       "symbol": "USD/INR",
       "display_name": "USD/INR",
       "ticker": "INR=X",
       "source": "Forex Interbank",
-      "price": 92.2925,
+      "price": 92.283,
       "currency": "INR",
-      "formatted_price": "₹92.29",
-      "change_pct": 0.23,
+      "formatted_price": "₹92.28",
+      "change_pct": 0.22,
       "change_cls": "up",
-      "change_text": "▲ 0.23%"
+      "change_text": "▲ 0.22%"
     },
     {
       "symbol": "SENSEX",
       "display_name": "SENSEX",
       "ticker": "^BSESN",
       "source": "BSE via Yahoo Finance",
-      "price": 83530.48,
+      "price": 83527.41,
       "currency": "INR",
-      "formatted_price": "₹83,530.48",
+      "formatted_price": "₹83,527.41",
       "change_pct": -1.27,
       "change_cls": "down",
       "change_text": "▼ 1.27%"
