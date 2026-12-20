@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:03:30.063Z",
+  "updated_at": "2026-12-20T04:46:53.754Z",
   "assets": [
     {
       "symbol": "CRUDE OIL",
@@ -57,9 +57,9 @@
       "price": 83654.4,
       "currency": "INR",
       "formatted_price": "₹83,654.40",
-      "change_pct": 0.08,
+      "change_pct": 0.14,
       "change_cls": "up",
-      "change_text": "▲ 0.08%"
+      "change_text": "▲ 0.14%"
     },
     {
       "symbol": "NIFTY 500",
