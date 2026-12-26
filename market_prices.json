@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-26T18:01:53.896Z",
+  "updated_at": "2026-12-26T21:41:08.533Z",
   "assets": [
     {
       "symbol": "CRUDE OIL",
       "display_name": "CRUDE OIL",
       "ticker": "CL=F",
       "source": "NYMEX WTI",
-      "price": 80.93,
+      "price": 80.63,
       "currency": "USD",
-      "formatted_price": "$80.93",
-      "change_pct": 0,
-      "change_cls": "flat",
-      "change_text": "● 0.00%"
+      "formatted_price": "$80.63",
+      "change_pct": -0.37,
+      "change_cls": "down",
+      "change_text": "▼ 0.37%"
     },
     {
       "symbol": "GOLD COMEX",
