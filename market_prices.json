@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:00:02.165Z",
+  "updated_at": "2027-01-02T09:59:52.868Z",
   "assets": [
     {
       "symbol": "CRUDE OIL",
@@ -42,9 +42,9 @@
       "display_name": "USD/INR",
       "ticker": "INR=X",
       "source": "Forex Interbank",
-      "price": 93.555,
+      "price": 93.55,
       "currency": "INR",
-      "formatted_price": "₹93.56",
+      "formatted_price": "₹93.55",
       "change_pct": -0.03,
       "change_cls": "down",
       "change_text": "▼ 0.03%"
@@ -57,9 +57,9 @@
       "price": 82228.83,
       "currency": "INR",
       "formatted_price": "₹82,228.83",
-      "change_pct": 0.84,
-      "change_cls": "up",
-      "change_text": "▲ 0.84%"
+      "change_pct": -0.02,
+      "change_cls": "down",
+      "change_text": "▼ 0.02%"
     },
     {
       "symbol": "NIFTY 500",
